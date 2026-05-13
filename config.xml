@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets" xmlns:android="http://schemas.android.com/apk/res/android" id="com.uum.introai" version="1.0.0">
+  <name>AI</name>
+  <description>UUM AI Course Project</description>
+  <author>Ng Ee Jing</author>
+  <content src="homePage.html"/>
+  <allow-navigation href="*"/>
+  <access origin="*"/>
+  <preference name="loglevel" value="DEBUG"/>
+  <preference name="AndroidLaunchMode" value="singleTop"/>
+  <preference name="SplashScreen" value="screen"/>
+  <preference name="AutoHideSplashScreen" value="true"/>
+  <preference name="SplashScreenDelay" value="1000"/>
+  <preference name="Fullscreen" value="false"/>
+  <platform name="android">
+    <icon src="res/android/icon/ldpi.png" density="ldpi"/>
+    <icon src="res/android/icon/mdpi.png" density="mdpi"/>
+    <icon src="res/android/icon/hdpi.png" density="hdpi"/>
+    <icon src="res/android/icon/xhdpi.png" density="xhdpi"/>
+    <icon src="res/android/icon/xxhdpi.png" density="xxhdpi"/>
+    <icon src="res/android/icon/xxxhdpi.png" density="xxxhdpi"/>
+    <preference name="AndroidWindowSplashScreenBackground" value="#ffffff"/>
+  </platform>
+  <preference name="KeepRunning" value="true"/>
+  <preference name="DisallowOverscroll" value="true"/>
+  <preference name="Orientation" value="portrait"/>
+  <access origin="*"/>
+  <allow-navigation href="https://*youtube.com/*"/>
+  <allow-navigation href="https://*youtu.be/*"/>
+  <allow-navigation href="https://*youtube-nocookie.com/*"/>
+  <platform name="android">
+    <allow-intent href="market:*"/>
+    <allow-intent href="https://*youtube.com/*"/>
+  </platform>
+  <preference name="WindowsStorePublisherName" value="My Name"/>
+  <preference name="WindowsStoreIdentityName" value="22e28833-ea2d-fa9f-65d1-7608f43c3fde"/>
+</widget>
